@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop HP Notebook 15 bs1xx",
+        "price": 8500000,
+        "image": "https://product.hstatic.net/200000722513/product/1024__5__824c05bb186d4c05826bb25eea92c719_medium.png"
+    },
+    {
+        "id": 2,
+        "name": "Laptop HP Probook 450G4",
+        "price": 8200000,
+        "image": "https://product.hstatic.net/200000722513/product/1024__5__824c05bb186d4c05826bb25eea92c719_medium.png"
+    },
+    {
+        "id": 3,
+        "name": "Laptop Dell Latitude E7270",
+        "price": 7100000,
+        "image": "https://product.hstatic.net/200000722513/product/1024__5__824c05bb186d4c05826bb25eea92c719_medium.png"
+    },
+    {
+        "id": 4,
+        "name": "Laptop HP 340s G7",
+        "price": 7500000,
+        "image": "https://product.hstatic.net/200000722513/product/1024__5__824c05bb186d4c05826bb25eea92c719_medium.png"
+    }
+]

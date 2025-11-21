@@ -1,25 +1,36 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from 'react';
+import Header from './components/Header';
+import ProductList from './components/ProductList';
+import Cart from './components/Cart';
+import CheckoutForm from './components/CheckoutForm';
 
-function App() {
+const App = () => {
+  const [page, setPage] = useState('products');
+
+  const handleNavigate = (newPage) => {
+    setPage(newPage);
+  };
+
+  const renderPage = () => {
+    switch (page) {
+      case 'cart':
+        return <Cart onNavigate={handleNavigate} />;
+      case 'checkout':
+        return <CheckoutForm onNavigate={handleNavigate} />;
+      case 'products':
+      default:
+        return <ProductList />;
+    }
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <Header onNavigate={handleNavigate} />
+      <main className="container">
+        {renderPage()}
+      </main>
     </div>
   );
-}
+};
 
 export default App;
